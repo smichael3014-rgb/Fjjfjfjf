@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.12.1
-      - run: unzip TERRA_Living_Nature_V1.zip
+      - run: unzip -o "*.zip"
       - run: gradle build
         working-directory: TERRA_Living_Nature_V1
       - uses: actions/upload-artifact@v4
